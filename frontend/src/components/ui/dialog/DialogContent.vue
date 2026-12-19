@@ -1,0 +1,4 @@
+<script setup>
+import { DialogPortal, DialogOverlay, DialogContent, DialogClose } from 'reka-ui'
+import { X } from 'lucide-vue-next'
+</script><template><DialogPortal><DialogOverlay class="fixed inset-0 z-40 bg-slate-950/50"/><DialogContent class="fixed left-1/2 top-1/2 z-50 max-h-[90vh] w-[calc(100%-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl focus:outline-none sm:p-7"><slot/><DialogClose class="absolute right-5 top-5 rounded-md p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus-visible:outline-2 focus-visible:outline-emerald-700" aria-label="Tutup"><X class="size-5"/></DialogClose></DialogContent></DialogPortal></template>
